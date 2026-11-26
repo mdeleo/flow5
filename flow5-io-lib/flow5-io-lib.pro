@@ -60,7 +60,7 @@ linux-g++ {
 
 
     #prevent sfinae warnings in the Qt libs
-    QMAKE_CXXFLAGS += -Wsfinae-incomplete=0
+    # QMAKE_CXXFLAGS += -Wsfinae-incomplete=0
 
 
 }

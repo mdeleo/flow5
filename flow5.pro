@@ -12,6 +12,7 @@ SUBDIRS = \
     flow5-io-lib \
     flow5-app \
 
+CONFIG += ordered
 
 TRANSLATIONS = meta/translations/flow5_zh_CN.ts \
                meta/translations/flow5_fr_FR.ts \

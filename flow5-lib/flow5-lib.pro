@@ -80,7 +80,7 @@ linux-g++ {
         #   openblasp: multi-threading without OMP
 #        LIBS += -lopenblas
 #        LIBS += -lopenblaso
-        LIBS += -lopenblasp
+        LIBS += -lopenblas
     }
 
 

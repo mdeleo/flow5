@@ -94,7 +94,7 @@ linux-g++ {
         #   openblasp: multi-threading without OMP
 #        LIBS += -lopenblas
 #        LIBS += -lopenblaso
-        LIBS += -lopenblasp
+        LIBS += -lopenblas
 
     }
 
@@ -123,7 +123,7 @@ linux-g++ {
 
 
     #prevent sfinae warnings in the Qt libs
-    QMAKE_CXXFLAGS += -Wsfinae-incomplete=0
+    # QMAKE_CXXFLAGS += -Wsfinae-incomplete=0
 }
 
 
